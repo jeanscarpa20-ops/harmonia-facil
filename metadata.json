@@ -1,0 +1,7 @@
+{
+  "name": "Harmonia Fácil",
+  "description": "An innovative app for musicians to learn harmonic theory intuitively by displaying chord degrees (I, V, vi) instead of traditional chord names, facilitating understanding of musical functions and easy transposition.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
